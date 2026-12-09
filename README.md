@@ -1,2 +1,8 @@
 # copilot-adventure-game
-Tiny CLI choose-your-own-adventure game written with GitHub Copilot
+
+Tiny command-line "choose your own adventure" game in Python, written with the help of GitHub Copilot Chat.
+
+Run it with: `python adventure.py`
+
+
+
